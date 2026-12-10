@@ -35,12 +35,10 @@ export default function Contato() {
         <div className="flex items-center gap-2 text-xs font-bold text-brand-gold uppercase tracking-wider mb-3">
           <span>05 // Canal oficial</span>
         </div>
-        <div className="border-b border-[#E2E8F0] pb-6 mb-8">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C]">
-            Solicite sua <span className="text-[#64748B]">avaliação</span>
-          </h1>
-        </div>
-        <p className="text-base sm:text-lg text-[#334155] max-w-2xl leading-relaxed font-light">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C] mb-4">
+          Solicite sua <span className="text-[#64748B]">avaliação</span>
+        </h1>
+        <p className="text-base sm:text-lg text-[#334155] max-w-2xl leading-relaxed font-light pb-8 border-b border-[#E2E8F0]">
           Cada consulta preliminar é submetida a um diagnóstico fático e jurídico prévio. Dedicamos análise individual a cada demanda antes de formalizarmos nossa proposta de atuação.
         </p>
       </section>

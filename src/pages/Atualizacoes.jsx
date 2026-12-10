@@ -57,12 +57,10 @@ export default function Atualizacoes() {
         <div className="flex items-center gap-2 text-xs font-bold text-brand-gold uppercase tracking-wider mb-3">
           <span>04 // Atualizações &amp; jurisprudência</span>
         </div>
-        <div className="border-b border-[#E2E8F0] pb-6 mb-8">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C]">
-            Acompanhe nossas <span className="text-[#64748B]">análises</span>
-          </h1>
-        </div>
-        <p className="text-base sm:text-lg text-[#334155] max-w-3xl leading-relaxed font-light">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C] mb-4">
+          Acompanhe nossas <span className="text-[#64748B]">análises</span>
+        </h1>
+        <p className="text-base sm:text-lg text-[#334155] max-w-3xl leading-relaxed font-light pb-8 border-b border-[#E2E8F0]">
           Acompanhamos decisões recentes dos tribunais, mudanças legislativas e inovações do ambiente digital. Produzimos notas técnicas e análises voltadas à segurança jurídica e à antecipação de riscos operacionais e processuais.
         </p>
       </section>

@@ -296,7 +296,7 @@ export default function Home() {
                 </span>
               </div>
 
-              <h1 className="flex flex-col tracking-tight font-bold text-[#18293C] leading-[1.12] text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] mb-4 sm:mb-5">
+              <h1 className="flex flex-col tracking-tight font-bold text-[#18293C] leading-[1.12] text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] mb-4">
                 <span>Rigor técnico e estratégia</span>
                 <span className="text-brand-gold">bem fundamentada.</span>
               </h1>
@@ -350,7 +350,7 @@ export default function Home() {
                 <div className="flex items-center gap-3 text-xs font-bold text-brand-gold uppercase tracking-wider mb-2.5">
                   <span>01 // Especialidades</span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#18293C] leading-tight mb-3">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#18293C] leading-tight mb-3.5">
                   Áreas de <span className="text-[#64748B]">especialidade</span>
                 </h2>
                 <p className="text-base text-[#475569] font-light max-w-2xl leading-relaxed">
@@ -424,7 +424,7 @@ export default function Home() {
             <div className="flex items-center gap-3 text-xs font-bold text-brand-gold uppercase tracking-wider mb-2.5">
               <span>02 // Pilares de atuação</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#18293C] tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#18293C] tracking-tight mb-3.5">
               Pilares <span className="font-light text-[#64748B]">de atuação</span>
             </h2>
             <p className="text-base sm:text-lg text-[#334155] leading-relaxed font-light max-w-3xl">
@@ -475,11 +475,11 @@ export default function Home() {
                     <img
                       src={AUTHOR.photo}
                       alt={`Retrato de ${AUTHOR.name}, advogado`}
-                      className="w-full aspect-[4/5] object-cover object-top rounded-2xl mb-6 shadow-sm"
+                      className="w-full aspect-square object-contain bg-[#112236] rounded-2xl mb-5 shadow-sm"
                       loading="lazy"
                     />
                   )}
-                  <p className="text-xl font-bold text-[#18293C] leading-tight mb-1.5">{AUTHOR.name}</p>
+                  <p className="text-xl font-bold text-[#18293C] leading-tight mb-1">{AUTHOR.name}</p>
                   <p className="text-sm text-[#475569] font-light mb-3">{AUTHOR.role}</p>
                   <div className="pt-3 border-t border-[#E2E8F0] flex items-center justify-between">
                     <span className="text-xs font-bold text-brand-gold tracking-wide">{AUTHOR.oab}</span>
@@ -546,7 +546,7 @@ export default function Home() {
             <div className="flex items-center gap-3 text-xs font-bold text-brand-gold uppercase tracking-wider mb-2.5">
               <span>04 // Perguntas frequentes</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#18293C] leading-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#18293C] leading-tight mb-3.5">
               Dúvidas <span className="text-[#64748B]">comuns</span>
             </h2>
             <p className="text-base sm:text-lg text-[#475569] font-light max-w-3xl leading-relaxed">

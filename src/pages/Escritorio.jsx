@@ -35,12 +35,10 @@ export default function Escritorio() {
         <div className="flex items-center gap-2 text-xs font-bold text-brand-gold uppercase tracking-wider mb-2.5">
           <span>02 // Institucional &amp; fundador</span>
         </div>
-        <div className="border-b border-[#E2E8F0] pb-4 mb-6">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C]">
-            Advocacia <span className="text-[#64748B]">sob medida</span>
-          </h1>
-        </div>
-        <p className="text-base sm:text-lg text-[#334155] max-w-3xl leading-relaxed font-light">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#18293C] mb-4">
+          Advocacia <span className="text-[#64748B]">sob medida</span>
+        </h1>
+        <p className="text-base sm:text-lg text-[#334155] max-w-3xl leading-relaxed font-light pb-8 border-b border-[#E2E8F0]">
           Somos uma banca estruturada para demandas complexas, com um número controlado de casos ativos. Isso nos permite atuação consultiva preventiva e condução direta pelos sócios em cada etapa da causa.
         </p>
       </section>
