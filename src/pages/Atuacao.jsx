@@ -1,13 +1,31 @@
 import React from 'react';
 import { Head } from 'vite-react-ssg';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ShieldCheck, Scale, FileText, Cpu, Award, PawPrint, HeartPulse } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Scale, FileText, Cpu, Award, PawPrint, HeartPulse, Building2 } from 'lucide-react';
 import Marquee from '../components/Marquee';
 
 export default function Atuacao() {
   const practiceAreas = [
     {
       num: "01",
+      slug: "direito-animal",
+      icon: PawPrint,
+      title: "Direito Animal & Responsabilidade Civil",
+      subtitle: "Tutela jurídica especializada na defesa dos animais de estimação e de seus tutores",
+      desc: "Atuação técnica e aprofundada em ações de guarda e custeio de animais, indenizações por erro médico-veterinário, conflitos sobre pets em condomínios, falhas no transporte aéreo, negativas de planos de saúde pet e responsabilização civil por maus-tratos, com base na jurisprudência mais recente dos tribunais.",
+      tags: ["Guarda de animais", "Erro médico-veterinário", "Pets em condomínios & transporte"]
+    },
+    {
+      num: "02",
+      slug: "direito-imobiliario",
+      icon: Building2,
+      title: "Direito Imobiliário",
+      subtitle: "Assessoria Jurídica Especializada para Corretores de Imóveis, due diligence e contratos",
+      desc: "Atuação preventiva e consultiva para dar segurança jurídica às suas operações de intermediação imobiliária. Estruturamos contratos de intermediação e exclusividade, análise documental (due diligence), distratos e defesa técnica do direito à comissão de corretagem, além de assessoria em compra, venda e locação.",
+      tags: ["Assessoria para corretores de imóveis", "Due diligence imobiliária", "Comissão de corretagem & contratos"]
+    },
+    {
+      num: "03",
       slug: "direito-digital",
       icon: Cpu,
       title: "Direito Digital & Ilícitos Cibernéticos",
@@ -16,7 +34,7 @@ export default function Atuacao() {
       tags: ["Remoção de conteúdo", "Perfis falsos & fraudes", "Responsabilidade de plataformas"]
     },
     {
-      num: "02",
+      num: "04",
       slug: "propriedade-intelectual",
       icon: Award,
       title: "Propriedade Intelectual & Marcas",
@@ -25,7 +43,7 @@ export default function Atuacao() {
       tags: ["Registro & atuação no INPI", "Oposições e recursos", "Combate à contrafação"]
     },
     {
-      num: "03",
+      num: "05",
       slug: "direito-autoral",
       icon: FileText,
       title: "Direito Autoral & Licenciamento",
@@ -34,7 +52,7 @@ export default function Atuacao() {
       tags: ["Contratos de licenciamento", "Proteção de obras", "Direito audiovisual"]
     },
     {
-      num: "04",
+      num: "06",
       slug: "direito-do-consumidor",
       icon: Scale,
       title: "Direito do Consumidor",
@@ -43,7 +61,7 @@ export default function Atuacao() {
       tags: ["Defesa de consumidores", "Defesa de fornecedores", "Conformidade com o CDC"]
     },
     {
-      num: "05",
+      num: "07",
       slug: "contratos",
       icon: ShieldCheck,
       title: "Contratos Sob Medida & Engenharia Jurídica",
@@ -52,16 +70,7 @@ export default function Atuacao() {
       tags: ["Elaboração contratual", "Mitigação de riscos", "Governança preventiva"]
     },
     {
-      num: "06",
-      slug: "direito-animal",
-      icon: PawPrint,
-      title: "Direito Animal & Responsabilidade Civil",
-      subtitle: "Tutela jurídica especializada em litígios envolvendo animais de estimação",
-      desc: "Atuação técnica em ações de guarda de animais, indenizações por erro médico-veterinário e responsabilização por maus-tratos, com base na jurisprudência mais recente sobre o tema.",
-      tags: ["Guarda de animais", "Erro médico-veterinário", "Responsabilidade civil"]
-    },
-    {
-      num: "07",
+      num: "08",
       slug: "plano-de-saude",
       icon: HeartPulse,
       title: "Ação Contra Plano de Saúde",
@@ -77,11 +86,11 @@ export default function Atuacao() {
         <title>Áreas de Atuação | Barreto Moreira Estratégia Jurídica</title>
         <meta
           name="description"
-          content="Direito Digital, Propriedade Intelectual, Direito Autoral, Direito do Consumidor, Ação Contra Plano de Saúde, Contratos Sob Medida e Direito Animal. Barreto Moreira OAB/SP 349457."
+          content="Direito Animal, Direito Imobiliário (com assessoria para corretores de imóveis), Direito Digital, Propriedade Intelectual, Direito Autoral, Consumidor, Contratos e Planos de Saúde. Barreto Moreira OAB/SP 349457."
         />
         <link rel="canonical" href="https://barretomoreira.com.br/atuacao" />
         <meta property="og:title" content="Áreas de Atuação | Barreto Moreira Estratégia Jurídica" />
-        <meta property="og:description" content="Direito Digital, Propriedade Intelectual, Direito Autoral, Consumidor, Planos de Saúde e Direito Animal. Conheça as áreas de especialidade do Barreto Moreira." />
+        <meta property="og:description" content="Direito Animal, Direito Imobiliário (assessoria para corretores), Direito Digital, Propriedade Intelectual, Consumidor e Planos de Saúde. Conheça as especialidades do Barreto Moreira." />
         <meta property="og:url" content="https://barretomoreira.com.br/atuacao" />
       </Head>
 
@@ -96,7 +105,7 @@ export default function Atuacao() {
           </h1>
         </div>
         <p className="text-base sm:text-lg text-[#334155] max-w-3xl leading-relaxed font-light">
-          Atuamos em sete frentes de especialização. Em cada uma, investigamos os fatos do caso a fundo antes de propor qualquer caminho jurídico — não aplicamos soluções padronizadas.
+          Atuamos em oito frentes de especialização. Em cada uma, investigamos os fatos do caso a fundo antes de propor qualquer caminho jurídico — não aplicamos soluções padronizadas.
         </p>
       </section>
 

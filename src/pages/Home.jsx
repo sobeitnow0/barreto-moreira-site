@@ -37,48 +37,55 @@ const AUTHOR = {
 const categories = [
   {
     num: '01',
+    slug: 'direito-animal',
+    name: 'Direito Animal & Responsabilidade Civil',
+    sub: 'Guarda de pets, erro médico-veterinário, condomínios, transporte e maus-tratos',
+    img: 'https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    num: '02',
+    slug: 'direito-imobiliario',
+    name: 'Direito Imobiliário',
+    sub: 'Assessoria jurídica especializada para corretores de imóveis, due diligence e contratos imobiliários',
+    img: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    num: '03',
     slug: 'direito-digital',
     name: 'Direito Digital',
     sub: 'Remoção de conteúdo, perfis falsos e responsabilidade civil de provedores',
     img: 'https://images.unsplash.com/photo-1596526131090-bcbe09e432d3?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
   },
   {
-    num: '02',
+    num: '04',
     slug: 'propriedade-intelectual',
     name: 'Propriedade Intelectual',
     sub: 'Proteção de ativos imateriais, oposições e recursos no INPI',
     img: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
   },
   {
-    num: '03',
+    num: '05',
     slug: 'direito-autoral',
     name: 'Direito Autoral',
     sub: 'Estruturação de licenciamentos, contratos de cessão e tutela de obras intelectuais',
     img: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80',
   },
   {
-    num: '04',
+    num: '06',
     slug: 'direito-do-consumidor',
     name: 'Direito do Consumidor',
     sub: 'Defesa de consumidores e de fornecedores em litígios de consumo complexos',
     img: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80',
   },
   {
-    num: '05',
+    num: '07',
     slug: 'contratos',
     name: 'Contratos Sob Medida',
     sub: 'Elaboração, mitigação de riscos operacionais e engenharia contratual',
     img: 'https://images.unsplash.com/photo-1648712898089-4435bc87b587?q=80&w=1073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
   },
   {
-    num: '06',
-    slug: 'direito-animal',
-    name: 'Direito Animal & Responsabilidade Civil',
-    sub: 'Ações de guarda, erro médico-veterinário e responsabilidade civil por maus-tratos',
-    img: 'https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=800&q=80',
-  },
-  {
-    num: '07',
+    num: '08',
     slug: 'plano-de-saude',
     name: 'Ação Contra Plano de Saúde',
     sub: 'Negativa de cobertura, reajuste abusivo e descredenciamento de rede',
@@ -111,6 +118,18 @@ const faqs = [
   {
     q: 'Houve suspeita de erro médico-veterinário ou falha em clínica/hospital pet. Cabe indenização?',
     a: 'Sim. A prestação de serviços médico-veterinários submete-se ao Código de Defesa do Consumidor (arts. 6º, VI, e 14 do CDC) e às regras gerais de responsabilidade civil (arts. 186 e 927 do Código Civil). Diante de erro no diagnóstico, em cirurgias ou negligência em internamento, é essencial reunir prontuário clínico integral, laudos e receituários. Demonstrado o nexo causal, cabe reparação por danos materiais (ressarcimento de valores e despesas com novos tratamentos) e compensação por danos morais pela dor suportada pelos tutores.',
+  },
+  {
+    q: 'O condomínio pode proibir a permanência de animais de estimação no apartamento?',
+    a: 'Em regra, não. O Superior Tribunal de Justiça (STJ, REsp 1.783.076/SP, Rel. Min. Ricardo Villas Bôas Cueva) firmou o entendimento de que a convenção condominial não pode proibir de forma genérica a criação e a guarda de animais de estimação nas unidades autônomas, desde que o animal não comprometa o sossego, a salubridade ou a segurança dos demais moradores (art. 1.277 e art. 1.336, IV, do Código Civil). Havendo imposição de multa ou notificação abusiva sem prova concreta de incômodo, é cabível tutela judicial de urgência (art. 300 do CPC) para anular a restrição.',
+  },
+  {
+    q: 'O corretor de imóveis tem direito à comissão de corretagem mesmo se comprador ou vendedor desistirem do negócio?',
+    a: 'Depende do momento em que ocorre a desistência. Pelo art. 725 do Código Civil, a remuneração é devida ao corretor uma vez que tenha conseguido o resultado útil previsto no contrato de mediação — ou seja, quando as partes chegam ao consenso efetivo e celebram o compromisso ou negócio, ainda que posteriormente haja arrependimento ou distrato por iniciativa de uma delas. Para blindar o recebimento, é fundamental formalizar previamente autorização de venda/exclusividade clara e registrar documentalmente a aproximação útil e as tratativas.',
+  },
+  {
+    q: 'Quais cuidados jurídicos o corretor de imóveis deve adotar para evitar responsabilização na intermediação?',
+    a: 'O art. 723 do Código Civil impõe ao corretor o dever de executar a mediação com diligência e prudência, prestando espontaneamente ao cliente todas as informações sobre segurança ou risco do negócio. Uma assessoria jurídica preventiva estrutura contratos de intermediação e exclusividade, checklists de due diligence documental (matrícula atualizada, certidões dos vendedores e gravames), cláusulas claras de pagamento de comissão e termos de ciência de risco, protegendo o profissional contra ações indenizatórias.',
   },
   {
     q: 'O plano de saúde negou atendimento médico de emergência ou internação alegando carência. Isso é legal?',
@@ -170,7 +189,7 @@ const testimonials = [
 const PAGE_TITLE =
   'Barreto Moreira | Estratégia Jurídica — Amilcar Barreto';
 const PAGE_DESCRIPTION =
-  'Escritório de advocacia em Santos/SP: Direito Digital, Propriedade Intelectual, Direito Autoral, Consumidor, Contratos e Planos de Saúde. OAB/SP 349457.';
+  'Escritório de advocacia em Santos/SP com foco em Direito Animal e Direito Imobiliário (incluindo assessoria para corretores de imóveis), além de Direito Digital, Propriedade Intelectual, Consumidor, Contratos e Planos de Saúde. OAB/SP 349457.';
 
 // Dados estruturados (LegalService + Person + FAQPage).
 // Só entram dados reais. Campos comentados: descomente quando tiver a informação.
@@ -270,7 +289,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             {/* Lado esquerdo */}
             <div className="lg:col-span-7 flex flex-col items-start text-left">
-              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 mb-4 sm:mb-5 rounded-full bg-white border border-[#E2E8F0] shadow-sm">
+              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 mb-4 sm:mb-5 rounded-full liquid-glass">
                 <span className="w-2 h-2 rounded-full bg-brand-gold"></span>
                 <span className="text-xs font-semibold text-[#18293C]">
                   Advocacia consultiva e litigiosa de alto impacto
@@ -278,15 +297,16 @@ export default function Home() {
               </div>
 
               <h1 className="flex flex-col tracking-tight font-bold text-[#18293C] leading-[1.12] text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] mb-4 sm:mb-5">
-                <span>Rigor técnico e defesa</span>
+                <span>Rigor técnico e estratégia</span>
                 <span className="text-brand-gold">bem fundamentada.</span>
               </h1>
 
               {/* Frase descritiva literal */}
               <p className="text-base sm:text-xl text-[#18293C] leading-relaxed max-w-xl mb-3 font-medium">
-                Escritório de advocacia em Santos/SP com atuação em Direito Digital,
-                Propriedade Intelectual, Direito Autoral, Direito do Consumidor,
-                Contratos, Direito Animal e ações contra planos de saúde.
+                Escritório de advocacia em Santos/SP com foco em Direito Animal e
+                Direito Imobiliário (com assessoria jurídica especializada para corretores
+                de imóveis), além de Direito Digital, Propriedade Intelectual, Consumidor,
+                Contratos e ações contra planos de saúde.
               </p>
 
               <p className="text-base sm:text-lg text-[#475569] leading-relaxed max-w-xl mb-8 font-light">
@@ -312,6 +332,7 @@ export default function Home() {
                 <img
                   src={heroImage}
                   alt="Análise de petição e documentos jurídicos no escritório Barreto Moreira"
+                  fetchPriority="high"
                   className="w-full h-full object-contain transition-transform duration-1000 hover:scale-105"
                 />
               </div>
@@ -333,7 +354,7 @@ export default function Home() {
                   Áreas de <span className="text-[#64748B]">especialidade</span>
                 </h2>
                 <p className="text-base text-[#475569] font-light max-w-2xl leading-relaxed">
-                  Atuamos em sete frentes do direito, com foco em causas que exigem pesquisa aprofundada e soluções sob medida.
+                  Atuamos em oito frentes do direito, com foco em causas que exigem pesquisa aprofundada e soluções sob medida.
                 </p>
               </div>
               <Link
@@ -363,8 +384,8 @@ export default function Home() {
 
                   <div className="relative z-10 flex justify-between items-center p-6">
                     <span className="text-xs font-bold text-brand-gold">{cat.num}.</span>
-                    <div className="w-8 h-8 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform group-hover:-rotate-45">
-                      <ArrowRight size={16} className="text-white" />
+                    <div className="w-8 h-8 rounded-full liquid-glass flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform group-hover:-rotate-45">
+                      <ArrowRight size={16} className="text-[#18293C]" />
                     </div>
                   </div>
 

@@ -32,9 +32,9 @@ export default function Atualizacoes() {
     {
       num: "04",
       icon: PawPrint,
-      title: "Direito Animal & Saúde Suplementar",
-      desc: "Evolução jurisprudencial sobre o regime jurídico dos animais de estimação (guarda e alimentos), erro médico-veterinário e teses contra negativas abusivas de planos de saúde.",
-      tag: "Direito das Relações de Cuidado"
+      title: "Direito Animal & Direito Imobiliário",
+      desc: "Evolução jurisprudencial sobre guarda de animais, condomínios e erro veterinário, além de precedentes sobre intermediação imobiliária, comissão de corretagem e segurança contratual.",
+      tag: "Focos Estratégicos"
     }
   ];
 

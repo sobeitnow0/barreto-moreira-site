@@ -22,7 +22,7 @@ export default function LGPDBanner() {
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-[60] p-4 sm:p-6 animate-fadeIn">
-      <div className="max-w-4xl mx-auto bg-[#0E1726]/95 backdrop-blur-2xl text-white rounded-2xl border border-white/10 shadow-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+      <div className="max-w-4xl mx-auto liquid-glass-dark text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex items-start gap-3 flex-1">
           <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
             <Shield size={20} className="text-brand-gold" />

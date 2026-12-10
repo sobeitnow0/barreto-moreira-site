@@ -1,8 +1,12 @@
 import React, { useState } from 'react';
 import { Head } from 'vite-react-ssg';
-import { Mail, ArrowRight, Shield, Check, Copy } from 'lucide-react';
+import { Mail, ArrowRight, Shield, Check, Copy, ExternalLink } from 'lucide-react';
 import { InstagramIcon } from '../components/Icons';
 import Marquee from '../components/Marquee';
+
+// ⚠️ Cole aqui o link do Google Forms de triagem preliminar quando estiver pronto.
+// Enquanto estiver vazio, apenas o canal oficial por e-mail será exibido.
+const GOOGLE_FORMS_URL = '';
 
 export default function Contato() {
   const [copied, setCopied] = useState(false);
@@ -86,6 +90,18 @@ export default function Contato() {
                   </>
                 )}
               </button>
+
+              {GOOGLE_FORMS_URL && (
+                <a
+                  href={GOOGLE_FORMS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-4 rounded-xl bg-brand-gold text-[#0E1726] font-bold text-xs hover:bg-brand-goldLight transition-all flex items-center justify-center gap-2 shadow-lg"
+                >
+                  <span>Formulário preliminar</span>
+                  <ExternalLink size={15} />
+                </a>
+              )}
             </div>
 
             {/* Cards de Apoio */}

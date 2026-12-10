@@ -9,7 +9,7 @@ export default function Escritorio() {
     "Especialista em Propriedade Intelectual (WIPO)",
     "CopyrightX – U.S. Copyright Law and EU Copyright Framework (Harvard Law School)",
     "Pós-Graduação em Direito Animal",
-    "Pós-Graduaçao em Direito do Consumidor",
+    "Pós-Graduação em Direito do Consumidor",
     "Litígio Internacional & Direito Energético (Univ. Heidelberg / ESDC)",
     "Direitos Autorais, Patentes & Bases Legais (FGV)",
     "Ex-Diretor Jurídico de E-commerce (Grão de Gente)",

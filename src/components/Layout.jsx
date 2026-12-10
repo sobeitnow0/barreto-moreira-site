@@ -49,8 +49,8 @@ export default function Layout() {
   return (
     <div className="min-h-screen bg-[#F8FAFC] font-sans text-[#18293C] flex flex-col selection:bg-[#18293C] selection:text-white relative">
       
-      {/* Header Fixo Minimalista com Glassmorphism */}
-      <header className="sticky top-0 z-50 bg-[#F8FAFC]/90 backdrop-blur-md border-b border-[#E2E8F0]">
+      {/* Header Fixo Minimalista com Liquid Glass */}
+      <header className="sticky top-0 z-50 liquid-glass border-b border-white/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[5.5rem] sm:min-h-[6rem] lg:min-h-[7rem] py-2 sm:py-2.5 flex items-center justify-between gap-4 lg:gap-6">
           <Logo onClick={() => setMobileMenuOpen(false)} />
 
