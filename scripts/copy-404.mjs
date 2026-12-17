@@ -1,9 +1,10 @@
-import { copyFileSync, readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
+import { copyFileSync, readFileSync, writeFileSync, readdirSync, statSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
-// 1. Copia dist/404/index.html → dist/404.html para o GitHub Pages
+// 1. Copia dist/404/index.html → dist/404.html e remove dist/404/ para não expor /404/ como página 200
 copyFileSync('dist/404/index.html', 'dist/404.html');
-console.log('✓ dist/404.html criado a partir de dist/404/index.html');
+rmSync('dist/404', { recursive: true, force: true });
+console.log('✓ dist/404.html criado e pasta dist/404 removida');
 
 // 2. Remove título template duplicado onde o vite-react-ssg já injetou <title data-rh="true">
 function cleanDuplicateTitles(dir) {

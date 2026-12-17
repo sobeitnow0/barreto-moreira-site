@@ -25,10 +25,10 @@ export default function Contato() {
           name="description"
           content="Solicite uma avaliação preliminar do seu caso. Atendimento por videoconferência com participação direta dos sócios. Retorno em até 2 dias úteis. OAB/SP 349457."
         />
-        <link rel="canonical" href="https://barretomoreira.com.br/contato" />
+        <link rel="canonical" href="https://barretomoreira.com.br/contato/" />
         <meta property="og:title" content="Contato & Avaliação | Barreto Moreira Estratégia Jurídica" />
         <meta property="og:description" content="Solicite uma avaliação preliminar do seu caso. Atendimento por videoconferência com participação direta dos sócios. Retorno em até 2 dias úteis." />
-        <meta property="og:url" content="https://barretomoreira.com.br/contato" />
+        <meta property="og:url" content="https://barretomoreira.com.br/contato/" />
       </Head>
       {/* Header Editorial */}
       <section className="pt-12 sm:pt-16 lg:pt-20 pb-8 sm:pb-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">

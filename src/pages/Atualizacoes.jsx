@@ -46,10 +46,10 @@ export default function Atualizacoes() {
           name="description"
           content="Acompanhe análises sobre decisões dos tribunais (STJ, STF, TJSP), teses regulatórias e inovações no direito pelo Barreto Moreira Estratégia Jurídica."
         />
-        <link rel="canonical" href="https://barretomoreira.com.br/atualizacoes" />
+        <link rel="canonical" href="https://barretomoreira.com.br/atualizacoes/" />
         <meta property="og:title" content="Atualizações & Jurisprudência | Barreto Moreira Estratégia Jurídica" />
         <meta property="og:description" content="Acompanhe análises sobre decisões dos tribunais, mudanças regulatórias e inovações no direito pelo Barreto Moreira Estratégia Jurídica." />
-        <meta property="og:url" content="https://barretomoreira.com.br/atualizacoes" />
+        <meta property="og:url" content="https://barretomoreira.com.br/atualizacoes/" />
       </Head>
 
       {/* Header Editorial */}

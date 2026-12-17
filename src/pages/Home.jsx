@@ -263,7 +263,7 @@ const schemaMarkup = {
 /* ------------------------------------------------------------------ */
 
 export default function Home() {
-  const areaLink = (slug) => `/atuacao#${slug}`;
+  const areaLink = (slug) => `/atuacao/#${slug}`;
 
   return (
     <div className="flex-1 flex flex-col w-full overflow-hidden bg-[#F8FAFC]">
@@ -317,7 +317,7 @@ export default function Home() {
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
                 <Link
-                  to="/contato"
+                  to="/contato/"
                   className="px-8 py-4 rounded-xl bg-[#18293C] text-white font-semibold text-sm hover:bg-brand-hover transition-all flex items-center justify-center gap-3 shadow-xl shadow-[#18293C]/20 group"
                 >
                   <span>Solicitar avaliação do caso</span>
@@ -358,7 +358,7 @@ export default function Home() {
                 </p>
               </div>
               <Link
-                to="/atuacao"
+                to="/atuacao/"
                 className="text-xs font-bold text-[#18293C] hover:text-brand-gold flex items-center gap-2 transition-colors shrink-0"
               >
                 <span>Ver portfólio de atuação</span>
@@ -526,7 +526,7 @@ export default function Home() {
                     Os conteúdos deste site têm caráter estritamente informativo e não substituem a análise técnica individualizada de um caso concreto por um advogado.
                   </p>
                   <Link
-                    to="/escritorio"
+                    to="/escritorio/"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[#18293C] hover:text-brand-gold transition-colors shrink-0"
                   >
                     <span>Conhecer a banca completa</span>

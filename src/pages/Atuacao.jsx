@@ -88,10 +88,10 @@ export default function Atuacao() {
           name="description"
           content="Direito Animal, Direito Imobiliário (com assessoria para corretores de imóveis), Direito Digital, Propriedade Intelectual, Direito Autoral, Consumidor, Contratos e Planos de Saúde. Barreto Moreira OAB/SP 349457."
         />
-        <link rel="canonical" href="https://barretomoreira.com.br/atuacao" />
+        <link rel="canonical" href="https://barretomoreira.com.br/atuacao/" />
         <meta property="og:title" content="Áreas de Atuação | Barreto Moreira Estratégia Jurídica" />
         <meta property="og:description" content="Direito Animal, Direito Imobiliário (assessoria para corretores), Direito Digital, Propriedade Intelectual, Consumidor e Planos de Saúde. Conheça as especialidades do Barreto Moreira." />
-        <meta property="og:url" content="https://barretomoreira.com.br/atuacao" />
+        <meta property="og:url" content="https://barretomoreira.com.br/atuacao/" />
       </Head>
 
       {/* Header Editorial */}
@@ -187,7 +187,7 @@ export default function Atuacao() {
             Encaminhe os fatos centrais do seu caso para estudo de viabilidade técnica e orientação prévia com os sócios.
           </p>
           <Link
-            to="/contato"
+            to="/contato/"
             className="px-8 py-4 rounded-xl bg-white text-[#0E1726] font-bold text-xs hover:bg-brand-goldLight transition-all inline-flex items-center gap-3 shadow-xl"
           >
             <span>Solicitar avaliação preliminar</span>

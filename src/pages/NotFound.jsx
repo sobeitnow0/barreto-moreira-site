@@ -1,10 +1,15 @@
 import React from 'react';
+import { Head } from 'vite-react-ssg';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Home } from 'lucide-react';
 
 export default function NotFound() {
   return (
     <div className="flex-1 flex flex-col items-center justify-center min-h-[60vh] px-4 sm:px-6 lg:px-8 text-center bg-[#F8FAFC]">
+      <Head>
+        <title>Página não encontrada | Barreto Moreira Estratégia Jurídica</title>
+        <meta name="robots" content="noindex, nofollow" />
+      </Head>
       
       {/* Número 404 monumental */}
       <div className="relative mb-8">
@@ -37,7 +42,7 @@ export default function NotFound() {
           <ArrowRight size={16} className="text-brand-gold transition-transform group-hover:translate-x-1" />
         </Link>
         <Link
-          to="/contato"
+          to="/contato/"
           className="px-8 py-4 rounded-xl bg-white text-[#18293C] border border-[#E2E8F0] font-semibold text-sm tracking-widest uppercase hover:bg-black/[0.02] transition-all flex items-center justify-center"
         >
           Solicitar Avaliação

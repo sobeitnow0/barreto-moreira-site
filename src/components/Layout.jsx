@@ -40,10 +40,10 @@ export default function Layout() {
 
   const navLinks = [
     { num: "01", name: "Início", path: "/" },
-    { num: "02", name: "O Escritório", path: "/escritorio" },
-    { num: "03", name: "Áreas de Atuação", path: "/atuacao" },
-    { num: "04", name: "Atualizações", path: "/atualizacoes" },
-    { num: "05", name: "Contato", path: "/contato" },
+    { num: "02", name: "O Escritório", path: "/escritorio/" },
+    { num: "03", name: "Áreas de Atuação", path: "/atuacao/" },
+    { num: "04", name: "Atualizações", path: "/atualizacoes/" },
+    { num: "05", name: "Contato", path: "/contato/" },
   ];
 
   return (

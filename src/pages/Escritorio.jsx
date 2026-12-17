@@ -25,10 +25,10 @@ export default function Escritorio() {
           name="description"
           content="Conheça o Barreto Moreira: banca fundada por Amilcar Barreto de Barros Moreira, com atuação direta dos sócios em cada causa. OAB/SP 349457."
         />
-        <link rel="canonical" href="https://barretomoreira.com.br/escritorio" />
+        <link rel="canonical" href="https://barretomoreira.com.br/escritorio/" />
         <meta property="og:title" content="O Escritório | Barreto Moreira Estratégia Jurídica" />
         <meta property="og:description" content="Conheça o Barreto Moreira: banca fundada por Amilcar Barreto de Barros Moreira, com atuação direta dos sócios em cada causa. OAB/SP 349457." />
-        <meta property="og:url" content="https://barretomoreira.com.br/escritorio" />
+        <meta property="og:url" content="https://barretomoreira.com.br/escritorio/" />
       </Head>
       {/* Header Editorial */}
       <section className="pt-12 sm:pt-16 lg:pt-20 pb-8 sm:pb-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
